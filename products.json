@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "nombre": "Sofá moderno",
+    "descripcion": "Sofá cómodo de 3 puestos",
+    "precio": 1200,
+    "reseñas": [
+      {
+        "usuario": "Juan",
+        "texto": "Muy cómodo",
+        "fecha": "2024-01-10"
+      },
+      {
+        "usuario": "Ana",
+        "texto": "Buen diseño",
+        "fecha": "2024-02-05"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Mesa de madera",
+    "descripcion": "Mesa elegante para comedor",
+    "precio": 800,
+    "reseñas": [
+      {
+        "usuario": "Carlos",
+        "texto": "Excelente calidad",
+        "fecha": "2024-03-01"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Silla ergonómica",
+    "descripcion": "Ideal para oficina",
+    "precio": 450,
+    "reseñas": [
+      {
+        "usuario": "Laura",
+        "texto": "Muy cómoda para trabajar",
+        "fecha": "2024-02-20"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Lámpara de pie",
+    "descripcion": "Lámpara moderna con luz ajustable",
+    "precio": 300,
+    "reseñas": [
+      {
+        "usuario": "Miguel",
+        "texto": "Perfecta para mi sala",
+        "fecha": "2024-01-15"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Sofa Cama doble",
+    "descripcion": "sofa cama doble con relieves y marmol",
+    "precio": 1080,
+    "reseñas": [
+      {
+        "usuarios": "Esteban Diaz",
+        "texto": "icreible sofa cama, muy comodo y elegante",
+        "fecha": "2024-06-01"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Silla de comedor",
+    "descripcion": "Silla de madera con diseño clásico",
+    "precio": 150,
+    "reseñas": [
+      {
+        "usuario": "Sofia",
+        "texto": "Muy resistente y bonita",
+        "fecha": "2024-04-10"
+      }
+    ]
+  }
+]
